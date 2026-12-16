@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Sky Scout Relay</title>
+<meta name="description" content="A 60 second booth mini game. Catch scout tokens, dodge blockers, build your combo.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <header>
+    <h1>Sky Scout Relay</h1>
+    <p>Catch the scout tokens. Dodge the blockers. 60 seconds on the clock.</p>
+  </header>
+  <section id="hud" aria-label="Game status">
+    <div>Score <strong id="score">0</strong></div>
+    <div>Combo <strong id="combo">x1</strong></div>
+    <div>Time <strong id="time">60</strong></div>
+    <div>Best <strong id="best">0</strong></div>
+  </section>
+  <div id="stage">
+    <canvas id="game" width="480" height="640" aria-label="Sky Scout Relay game canvas"></canvas>
+    <div id="overlay">
+      <h2 id="overlayTitle">Ready to scout?</h2>
+      <p id="overlayText">Move with arrow keys, A and D, swipe, or the buttons below. Grab gold tokens, avoid red blockers.</p>
+      <button id="startBtn" type="button">Start run</button>
+    </div>
+  </div>
+  <nav id="touch" aria-label="Touch controls">
+    <button id="leftBtn" type="button" aria-label="Move left">&#9664; Left</button>
+    <button id="dashBtn" type="button" aria-label="Dash">Dash</button>
+    <button id="rightBtn" type="button" aria-label="Move right">Right &#9654;</button>
+  </nav>
+  <p id="hint">Keyboard: &#8592; &#8594; or A/D to move, Space to dash, P to pause.</p>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
